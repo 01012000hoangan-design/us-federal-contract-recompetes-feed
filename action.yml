@@ -1,0 +1,13 @@
+name: "us-federal-contract-recompetes-feed"
+description: "Search USASpending.gov federal contract awards & upcoming recompetes by sector."
+inputs:
+  sector:
+    description: "Target sector to inspect"
+    required: true
+    default: "IT_Software"
+runs:
+  using: "composite"
+  steps:
+    - name: Run us-federal-contract-recompetes-feed CLI
+      shell: bash
+      run: python "${{ github.action_path }}/cli.py" "${{ inputs.sector }}"
