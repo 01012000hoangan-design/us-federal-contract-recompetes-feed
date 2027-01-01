@@ -2,7 +2,7 @@
 
 > Daily USASpending federal contract recompetes & World Bank procurement notices feed (0% PII) + zero-dep GovCon search CLI & GitHub Action.
 
-**Last sample refresh:** `2026-12-31` • **Runtime:** `0%` AI deterministic • **Privacy:** `0%` personal PII (public registries only)
+**Last sample refresh:** `2027-01-01` • **Runtime:** `0%` AI deterministic • **Privacy:** `0%` personal PII (public registries only)
 
 ---
 
