@@ -1,6 +1,6 @@
 # us-federal-contract-recompetes-feed
 
-> Daily USASpending federal contract recompetes & World Bank procurement notices feed (0% PII) + zero-dep GovCon search CLI & GitHub Action.
+> AveraField · BidRadar — Daily USASpending federal contract recompetes & World Bank procurement notices feed (0% PII) + GovCon CLI & GitHub Action.
 
 **Last sample refresh:** `2027-01-02` • **Runtime:** `0%` AI deterministic • **Privacy:** `0%` personal PII (public registries only)
 
