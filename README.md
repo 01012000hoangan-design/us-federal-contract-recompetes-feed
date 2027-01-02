@@ -4,13 +4,20 @@
 
 **Last sample refresh:** `2027-01-02` • **Runtime:** `0%` AI deterministic • **Privacy:** `0%` personal PII (public registries only)
 
+[![Live Data Snapshot & 3-Second Web Scanner](https://af-global-tenders.pages.dev/social-card.png)](https://af-global-tenders.pages.dev/)
+
 ---
 
 ## Try It in 10 Seconds (Zero Installs, Zero Signup)
 
-- **Live Web Scanner & Excel Workbench:** [https://af-global-tenders.pages.dev/](https://af-global-tenders.pages.dev/)
+- **Live 3-Second Web Scanner & Excel Workbench:** [https://af-global-tenders.pages.dev/](https://af-global-tenders.pages.dev/)
 - **1-Click Free 5-Row Excel `.CSV`:** [Download Sample CSV →](https://vn-english-api-mcp.autofactory-radar.workers.dev/v1/exports/csv?site=09&mode=free)
 - **Fresh 5-Row Dataset Mirror (auto-updated nightly):** [`data/sample_5_rows.csv`](./data/sample_5_rows.csv)
+- **Live Google Sheets Formula (paste into cell `A1` — refreshes automatically):**
+
+```excel
+=IMPORTDATA("https://vn-english-api-mcp.autofactory-radar.workers.dev/v1/exports/csv?site=09&mode=free")
+```
 
 ## Zero-Dependency Python CLI (`Python 3.10+`, stdlib only)
 
